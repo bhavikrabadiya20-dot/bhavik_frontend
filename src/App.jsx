@@ -18,7 +18,7 @@ function App() {
     setidEdit(true)
     seteditId(newId)
   }
-  const BASE_URL = "http://127.0.0.1:8000"
+  const BASE_URL = "https://studentmanagement-backend-8x86.onrender.com"
   async function fetchAllStudents() {
     const responce = await axios.get(`${BASE_URL}/student`)
     const result = responce.data
